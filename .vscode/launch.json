@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            /* require("LuaPanda").start("127.0.0.1", 8818) */
+            "name": "LuaPanda - Attach (8818)",
+            "type": "lua",
+            "request": "attach",
+            "stopOnEntry": false
+        }
+    ]
+}
